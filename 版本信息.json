@@ -277,12 +277,12 @@
    "sha256": "b106ef6198a9862ed2b5b873e944ecf3583c631a84a7462d400ecc1910ce7fee"
   },
   "LICENSES/素材来源与作者.txt": {
-   "bytes": 20855,
-   "sha256": "bd5b44e15434e423ed7bab62929f622117b8d227c428b5622f644eba1fc4fccb"
+   "bytes": 20483,
+   "sha256": "6f96dc5aa558391a1214c6eb61205e69154514c4419c5ad422313f9c124caf41"
   },
   "README_先看.txt": {
-   "bytes": 2731,
-   "sha256": "18a8805687e87265f94366aee05fa7692393e7e0256ca6714c0c46168a36bf82"
+   "bytes": 2671,
+   "sha256": "dc12093cb10de614853059f6c8c9296285b9f96500e73b1b2de1228ef5dd54e3"
   },
   "启动游戏.exe": {
    "bytes": 89088,

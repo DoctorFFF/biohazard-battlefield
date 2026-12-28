@@ -109,14 +109,13 @@
 
 感谢下面所有作者。大多数素材经过裁剪、减面、重做材质或重新绑定；没有列出的部分由本项目制作。同一份名单也在 `LICENSES/素材来源与作者.txt`。
 
-<details><summary><b>只许个人非商业使用（4 项）</b></summary>
+<details><summary><b>只许个人非商业使用（3 项）</b></summary>
 
-这些作者只允许非商业使用；带 ND 的不允许改编后再分发。所以这个游戏包请自己玩，不要转发、上传或出售。
+这些作者只允许非商业使用，不得贩卖或用于盈利。
 
 - L96A1 / ARIA / CC-BY-NC-4.0<br><https://sketchfab.com/3d-models/l96a1-e46ec65c62dc4173ae2f415b21e406ed>
 - Marana - The Jester / BamPistache / karinkreeft8 / CC-BY-NC-4.0<br><https://sketchfab.com/3d-models/marana-the-jester-f14d2177479d42c88781d14e30cc4f19>
 - Private Military Contractor / Mateusz Woliński / jeandiz / CC-BY-NC-4.0<br><https://sketchfab.com/3d-models/private-military-contractor-a49af6fe14fb46dba2a1ec8ec76cf350>
-- Ubisoft La Forge Animation Dataset (LaFAN1) · 人物行走、持枪、奔跑、冲刺 / Ubisoft La Forge (Félix G. Harvey, Mike Yurick, Derek Nowrouzezahrai, Christopher Pal), solved again by Daniel Holden / CC-BY-NC-ND-4.0<br><https://github.com/ubisoft/ubisoft-laforge-animation-dataset>
 
 </details>
 
