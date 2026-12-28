@@ -1,0 +1,300 @@
+{
+ "name": "CF 生化战场",
+ "version": "7.0.0",
+ "built": "2026-12-28 14:17",
+ "source": "82bf0ed1807eba88c0c69691a7555b9ac3db1b27",
+ "files": {
+  "game/CF_Biohazard.html": {
+   "bytes": 10804945,
+   "sha256": "1504fc43837151bab64e64fde34c1a6afe459df0d32157f258e81cecb02d62b5"
+  },
+  "game/packs/effects.js": {
+   "bytes": 2618005,
+   "sha256": "6b0f23da9bf6f3cabd1c0327710a3a85c71f1e3ab8e7bcdc8a775088ec77b2b0"
+  },
+  "game/packs/figures_1.js": {
+   "bytes": 1987401,
+   "sha256": "f6ae3374b18cb29bc6a7ce9791086e4101b3e568ff5595713928f1cde8ad843c"
+  },
+  "game/packs/figures_2.js": {
+   "bytes": 4682965,
+   "sha256": "194cbac0d3a593935bd1e8d2b2701aca9774dfa2b44d978105ae6fc16a9e2372"
+  },
+  "game/packs/figures_3.js": {
+   "bytes": 6249489,
+   "sha256": "3ff80c7228e10069d1a4afa6945ede6725fd509454cf6bc387e08eaa6f2d57e7"
+  },
+  "game/packs/figures_4.js": {
+   "bytes": 6432673,
+   "sha256": "2e40c33ab87fedf7fda1ac04d777cdf041270e0d079c8879c352dbcfca7938b6"
+  },
+  "game/packs/figures_5.js": {
+   "bytes": 6428597,
+   "sha256": "e0f7c597d3e22d0c0f097d3b2d233527d6197f38338aedfbcda73955583768df"
+  },
+  "game/packs/figures_6.js": {
+   "bytes": 6037409,
+   "sha256": "8a31441444d91da42e974acbee5703ad38872134dc893d381f610c939385eb5d"
+  },
+  "game/packs/figures_7.js": {
+   "bytes": 6643409,
+   "sha256": "ee0a2dd43f010f0c84e1075a13baafc51abcc4fdbfec4e0486fd09bb4d84fca7"
+  },
+  "game/packs/figures_8.js": {
+   "bytes": 6134785,
+   "sha256": "1c135e3f9f53b6d44c13581950e40995ce3a43c32433910375751c51e9468f2b"
+  },
+  "game/packs/figures_9.js": {
+   "bytes": 5051793,
+   "sha256": "09aae1767a98f6db8a989144b855a553c16f8ef11304db724ee0329bfa203836"
+  },
+  "game/packs/guns_1.js": {
+   "bytes": 4402317,
+   "sha256": "0d792091648f293608077f67fe61f14497724350c6cce36291af73c40ad5dcc9"
+  },
+  "game/packs/guns_10.js": {
+   "bytes": 3724109,
+   "sha256": "321cdfc7ba4b843190c6ef279231468c57f77c015144fcc1e199e2f6ebf02bff"
+  },
+  "game/packs/guns_11.js": {
+   "bytes": 5111717,
+   "sha256": "41c96391ca8bbc1efcff1bc6b010c66b9b4bae2ad76a9fa687dbe5c99e36ccbf"
+  },
+  "game/packs/guns_12.js": {
+   "bytes": 3233177,
+   "sha256": "7ef1395dc28f9ca721f588c3c78e587f1b9f2ea522d2fb4aed0ea053f94ce7b3"
+  },
+  "game/packs/guns_13.js": {
+   "bytes": 4719313,
+   "sha256": "2d65f035e67e44b23df80777f8623b410939bfc1a5cd1c1ba7700aeedba3d2f4"
+  },
+  "game/packs/guns_14.js": {
+   "bytes": 5388485,
+   "sha256": "bd26b858d04f2fd5e83f3487fd1f3a59de79a4cd8cec32ba520e34641b7a966f"
+  },
+  "game/packs/guns_15.js": {
+   "bytes": 3864617,
+   "sha256": "f3fb068aff3c3689cade8ece13a457962e72a9a2a4d60c96b08e151d01c9e934"
+  },
+  "game/packs/guns_16.js": {
+   "bytes": 3518589,
+   "sha256": "cd5fab5dbba5331b86abf80b73b7f3f8025ce8cb56523c469196290f4e4247d1"
+  },
+  "game/packs/guns_17.js": {
+   "bytes": 3951561,
+   "sha256": "54dc4afe1b3249eb982971656708bb2a741b5e5d42eb04a7bd098aaab7a249e3"
+  },
+  "game/packs/guns_18.js": {
+   "bytes": 3990097,
+   "sha256": "a3c4556e67e83fc79193a257856c80e96a3691f40428b4e0c2daaaba10735aeb"
+  },
+  "game/packs/guns_19.js": {
+   "bytes": 4607601,
+   "sha256": "a743dcc7a3be57a2372b1a4d6c75df5b4e50d5904d16db201ad7138223b4ac08"
+  },
+  "game/packs/guns_2.js": {
+   "bytes": 2995245,
+   "sha256": "4e424793d386279519112ade10a4508379944e63697506fded4acc044f3e24d2"
+  },
+  "game/packs/guns_20.js": {
+   "bytes": 3796097,
+   "sha256": "ddb983b38ad98bf115004b44d7aaa36dca9077520aee2a0b8868f3261df44870"
+  },
+  "game/packs/guns_21.js": {
+   "bytes": 4240145,
+   "sha256": "7714b3244de05898a4978b726ba4236ce1d948ba4d61bbd71fbf4cee3c9024f5"
+  },
+  "game/packs/guns_22.js": {
+   "bytes": 3363473,
+   "sha256": "a8339a66c5def6f78aeb8f929777d4a22c3473bd9b592231ae0a91e4da4a7983"
+  },
+  "game/packs/guns_3.js": {
+   "bytes": 5479825,
+   "sha256": "65ffae742a085d2f6beb908daabd8a81944ba1f31e9906f378f40ba4071f546b"
+  },
+  "game/packs/guns_4.js": {
+   "bytes": 3502569,
+   "sha256": "de134cf5c7311fb192d60d3709efa4a0061e59692f23c24e36948b93595007ac"
+  },
+  "game/packs/guns_5.js": {
+   "bytes": 3758205,
+   "sha256": "6dfa8cfca2fca36e78b561cefea372e6d0cecdc1e547d364ceb763d0feafdcd8"
+  },
+  "game/packs/guns_6.js": {
+   "bytes": 4468093,
+   "sha256": "b88992a080d1c6908e70597fa71a70e4b4898227f26fe58eaeb9b5e06989320d"
+  },
+  "game/packs/guns_7.js": {
+   "bytes": 4817713,
+   "sha256": "e37fb00a72fe4c50ce0734bd7888904f432bdc21b8d850cffb710af456344c89"
+  },
+  "game/packs/guns_8.js": {
+   "bytes": 4779581,
+   "sha256": "4a9130d7b079eaa2c93631d7d4bd51be596de112407497490ff16954634422e5"
+  },
+  "game/packs/guns_9.js": {
+   "bytes": 2818921,
+   "sha256": "b77525692f75c7513cfdf089e686ac1c7ca98266b5350919f6049f544d690159"
+  },
+  "game/packs/map_arena.js": {
+   "bytes": 134545,
+   "sha256": "1a87bee402dcb4d10473a8b8f627b21ebbd72063709c34be80164b2aa8ef2ad4"
+  },
+  "game/packs/map_blade_village.js": {
+   "bytes": 2225253,
+   "sha256": "79a8f04f83387b77b47c4c53e6cb1d53949b73c246c8b69b980f1c5d5b0f0efa"
+  },
+  "game/packs/map_carnival.js": {
+   "bytes": 285893,
+   "sha256": "9cdd4c4e44aecfb04ec14b60eb8490b32306adcbc9481120af1f4544b1cd6abd"
+  },
+  "game/packs/map_death_center.js": {
+   "bytes": 70665,
+   "sha256": "5f48d60191c6a65936524904f15c57712c799020f862c6dd8a6edf5d534a6b62"
+  },
+  "game/packs/map_death_tunnel.js": {
+   "bytes": 17605,
+   "sha256": "7c9cbcba6b76ea63eab95dbc2d09e581898ccabe2d77146f470a1a8c45b88e0a"
+  },
+  "game/packs/map_desert_storm.js": {
+   "bytes": 1170021,
+   "sha256": "1adf7ac28e299bf7915a75c1188a0b83321c3d6cf66952dccc2f59492888d80d"
+  },
+  "game/packs/map_district13.js": {
+   "bytes": 120233,
+   "sha256": "b110bd8250f12257f53399df23e6dd502f757d98530d149a9954867c9dc0d6a8"
+  },
+  "game/packs/map_dreadnought.js": {
+   "bytes": 25217,
+   "sha256": "3da5ae12728430d2dd5c801c483e439cc4fbacee1f06257c7c3e06ff929dd9e0"
+  },
+  "game/packs/map_hotel.js": {
+   "bytes": 3070061,
+   "sha256": "b3ad970850807f4fdf05a88f8c05c4a18258205694a550263f0b9e92657498b5"
+  },
+  "game/packs/map_ice_fortress.js": {
+   "bytes": 738237,
+   "sha256": "79ac7b81750a9f88d2ca09da9139ed5f6c8d5b197baeb89c692495a046810459"
+  },
+  "game/packs/map_ice_valley.js": {
+   "bytes": 1308157,
+   "sha256": "4e073a147db863d4c50d0bea6cebe1aa44d4f9a5f10fb89bbe5e1647416b596a"
+  },
+  "game/packs/map_melee_arena.js": {
+   "bytes": 43701,
+   "sha256": "e2b8bd245df3e57425f6da621f4e0510203a73812686d4e3be8b9879a2ef8036"
+  },
+  "game/packs/map_nano_port.js": {
+   "bytes": 2460869,
+   "sha256": "b983a800f5e29d7058122183aa7e99b6fc07722807155b6a2c84bdb8090db81c"
+  },
+  "game/packs/map_nightfall.js": {
+   "bytes": 85809,
+   "sha256": "686850968a8a55dd4b7b8236770ee7f97d71fa849e6b7bbe8d5f25242a51c270"
+  },
+  "game/packs/map_pyramid_1.js": {
+   "bytes": 6759217,
+   "sha256": "3ad284aa5448bd3ac4edf4c1001640d1a99444ed66e3de1c827974b47e2003bc"
+  },
+  "game/packs/map_pyramid_2.js": {
+   "bytes": 759781,
+   "sha256": "2d1be2b02416e85a4935aedd61b38753236f9b8a4540d3fa7aebf1036faaf348"
+  },
+  "game/packs/map_research_base.js": {
+   "bytes": 45081,
+   "sha256": "50a2538e6b30f8e28c3be554304179db453001e08f599614c7d07e10738f2abb"
+  },
+  "game/packs/map_space_fortress.js": {
+   "bytes": 26125,
+   "sha256": "2a8b9744868f4aa60215203c0112150862d65800184c490c6e8868f08c3fe623"
+  },
+  "game/packs/map_transport_ship.js": {
+   "bytes": 1461777,
+   "sha256": "047b463c8b0de7a94cc661d0862c886b94c01814e62b9027ff9958d4008431d1"
+  },
+  "game/packs/map_village.js": {
+   "bytes": 1842813,
+   "sha256": "dcad8560d83054cb3eff9febeca6634779beed0d8ad1707f121266e9dea191bb"
+  },
+  "game/packs/maps_1.js": {
+   "bytes": 5740245,
+   "sha256": "23a02afb11996a2a4c63405330c65e41ac793dcedf0163ac983318dcdf2a2ff0"
+  },
+  "game/packs/maps_2.js": {
+   "bytes": 6782417,
+   "sha256": "04ac592461e5f73b4953d1717d0dece7d2ef53824c0bf4d293e28bd906a5afa8"
+  },
+  "game/packs/maps_3.js": {
+   "bytes": 5676729,
+   "sha256": "b7062bbccdac54f735cd13acd9732354c13e903b16eaa85f5be27341028371eb"
+  },
+  "game/packs/maps_4.js": {
+   "bytes": 6798457,
+   "sha256": "6b456e21942b5a703bc7fc4a7e01875e9d56f91e89ed06c6624407e4bc480d6c"
+  },
+  "game/packs/maps_5.js": {
+   "bytes": 6892761,
+   "sha256": "76da14a224dc2ff08f68a45592bf0b6dce8e2317c287dcbb398a49dae0f90b61"
+  },
+  "game/packs/maps_6.js": {
+   "bytes": 2371953,
+   "sha256": "a8f8c0a5944509787287545dcf9d13f5e1c5c530bbdc0f15e9fafb0b1dfb1de4"
+  },
+  "game/packs/rest_1.js": {
+   "bytes": 4830737,
+   "sha256": "369448e4107b3351dd3756dd701368efc83ac47f8aa680b1a881f11bf35f1772"
+  },
+  "game/packs/rest_2.js": {
+   "bytes": 4547753,
+   "sha256": "1699fb09758f0b6d4c769a6ea64d0aaa841fd9186904a788e8cbb53b9e93cea7"
+  },
+  "game/packs/sounds_1.js": {
+   "bytes": 6970593,
+   "sha256": "a597be64fc496e89dcdc81a0b4146faffa7f28ae89ecd98e3a9ef03ebb8d409b"
+  },
+  "game/packs/sounds_2.js": {
+   "bytes": 6982209,
+   "sha256": "9e7b8f16414fd1f22267631b5b993bc42f61641ae64a5ebf650849c7a81208fb"
+  },
+  "game/packs/sounds_3.js": {
+   "bytes": 3269609,
+   "sha256": "4f29210e4549da05440149666d2c4b0183063923ec190fabcd95394e916f2403"
+  },
+  "LICENSES/fflate-LICENSE.txt": {
+   "bytes": 1069,
+   "sha256": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243"
+  },
+  "LICENSES/makehuman-assets-CC0.txt": {
+   "bytes": 7240,
+   "sha256": "a52b8f401ceb83456e0eb21fe2527df48c67dfc73a53c8665cc63338c0934c1b"
+  },
+  "LICENSES/three-LICENSE.txt": {
+   "bytes": 1081,
+   "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+  },
+  "LICENSES/three-mesh-bvh-LICENSE.txt": {
+   "bytes": 1072,
+   "sha256": "b106ef6198a9862ed2b5b873e944ecf3583c631a84a7462d400ecc1910ce7fee"
+  },
+  "LICENSES/素材来源与作者.txt": {
+   "bytes": 20855,
+   "sha256": "bd5b44e15434e423ed7bab62929f622117b8d227c428b5622f644eba1fc4fccb"
+  },
+  "README_先看.txt": {
+   "bytes": 2731,
+   "sha256": "18a8805687e87265f94366aee05fa7692393e7e0256ca6714c0c46168a36bf82"
+  },
+  "启动游戏.exe": {
+   "bytes": 89088,
+   "sha256": "1036f9aef82bd6ea95e7ca0c6792ed2483c60552407d4ab2ebb6790b804ba57a"
+  },
+  "启动游戏_Mac.command": {
+   "bytes": 1351,
+   "sha256": "f62d47ac22cb5076299b9bce6a023719b66ffea5d454560ae6dc26e15360c87a"
+  },
+  "备用启动.cmd": {
+   "bytes": 1222,
+   "sha256": "775385c26cd7ed91aa3d9f685c23e2a903d7c88f048d536268c16e4b5c3f19df"
+  }
+ }
+}
